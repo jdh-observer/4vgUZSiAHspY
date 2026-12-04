@@ -6,7 +6,7 @@ jupyter:
       extension: .md
       format_name: markdown
       format_version: '1.3'
-      jupytext_version: 1.19.6
+      jupytext_version: 1.19.7
   kernelspec:
     display_name: Python 3 (ipykernel)
     language: python
@@ -221,7 +221,7 @@ display(Image("./media/warc_distribution_run1.png"), metadata=metadata)
 ```
 
 <!-- #region editable=true slideshow={"slide_type": ""} tags=["hermeneutics"] -->
-The distribution in the pie chart above can be created for any WARC file by running an overview script that can be found in the [WEBCHILD Github repository](https://github.com/WEB-CHILD/Scripts/blob/main/warc_content_pie.py){:target="_blank"}.
+The distribution in the pie chart above can be created for any WARC file by running an overview script that can be found in the [WEBCHILD Github repository](https://github.com/WEB-CHILD/Scripts/blob/main/warc_content_pie.py).
 <!-- #endregion -->
 
 <!-- #region citation-manager={"citations": {"64mjc": [{"id": "", "source": "zotero"}]}} editable=true slideshow={"slide_type": ""} tags=["hermeneutics"] -->
@@ -285,7 +285,7 @@ Retrieval Augmented Generation (RAG) operates by embedding document chunks into 
 <!-- #endregion -->
 
 <!-- #region editable=true jp-MarkdownHeadingCollapsed=true slideshow={"slide_type": ""} tags=["hermeneutics"] -->
-Drawing on database indexing techniques, Ballsun-Stanton proposed building a binary index: a presence/absence classification per document per category, enabling faceted search by deductively identified concepts rather than retrieval by vector similarity. The genesis of this approach was OpenAI's publication of [GPT-OSS-Safeguard](https://huggingface.co/openai/gpt-oss-safeguard-120b){:target="_blank"}, an open-weight model that classifies incoming text against developer-defined policies. The same architecture applied to the parent GPT-OSS model could power a classifier based on researcher-defined categories rather than safety policies, drawing on established approaches in multiclass text classification (<cite id="d14sm"><a href="#zotero%7C13014974%2FSY4XQWST">(Walsh &#38; Greaney, 2025)</a></cite>). (<cite id="4kn4j"><a href="#zotero%7C13014974%2F9JDELNNG">(Huskey, 2025)</a></cite>) demonstrates a comparable pattern in digital humanities: using fine-tuned language models as cost-effective instruments for tedious classification tasks that would otherwise create bottlenecks in the research pipeline.
+Drawing on database indexing techniques, Ballsun-Stanton proposed building a binary index: a presence/absence classification per document per category, enabling faceted search by deductively identified concepts rather than retrieval by vector similarity. The genesis of this approach was OpenAI's publication of [GPT-OSS-Safeguard](https://huggingface.co/openai/gpt-oss-safeguard-120b), an open-weight model that classifies incoming text against developer-defined policies. The same architecture applied to the parent GPT-OSS model could power a classifier based on researcher-defined categories rather than safety policies, drawing on established approaches in multiclass text classification (<cite id="d14sm"><a href="#zotero%7C13014974%2FSY4XQWST">(Walsh &#38; Greaney, 2025)</a></cite>). (<cite id="4kn4j"><a href="#zotero%7C13014974%2F9JDELNNG">(Huskey, 2025)</a></cite>) demonstrates a comparable pattern in digital humanities: using fine-tuned language models as cost-effective instruments for tedious classification tasks that would otherwise create bottlenecks in the research pipeline.
 <!-- #endregion -->
 
 <!-- #region editable=true jp-MarkdownHeadingCollapsed=true slideshow={"slide_type": ""} tags=["hermeneutics"] -->
@@ -333,7 +333,7 @@ Crash resilience was a hard operational requirement, not defensive engineering. 
 <!-- #endregion -->
 
 <!-- #region editable=true jp-MarkdownHeadingCollapsed=true slideshow={"slide_type": ""} tags=["hermeneutics"] -->
-Correctness of the classifications was established through iterative prompt calibration. Results from an initial run were sampled, and domain experts audited the classifications against source documents. This process is described in the following section. Where the model's judgements diverged from expert assessment, category prompts were refined, and the corpus reprocessed. The 20b variant of GPT-OSS was used for development iteration; all published results were produced with the 120b model, which adhered closely enough to the refined prompts that further calibration was not required at scale. All code for the classification can be found in the [LLM Document Discovery repository](https://github.com/WEB-CHILD/LLM-Document-Discovery){:target="_blank"} (<cite id="i8a2m"><a href="#zotero%7C13014974%2FYBF3A9PZ">(Ballsun-Stanton et al., 2026)</a></cite>).
+Correctness of the classifications was established through iterative prompt calibration. Results from an initial run were sampled, and domain experts audited the classifications against source documents. This process is described in the following section. Where the model's judgements diverged from expert assessment, category prompts were refined, and the corpus reprocessed. The 20b variant of GPT-OSS was used for development iteration; all published results were produced with the 120b model, which adhered closely enough to the refined prompts that further calibration was not required at scale. All code for the classification can be found in the [LLM Document Discovery repository](https://github.com/WEB-CHILD/LLM-Document-Discovery) (<cite id="i8a2m"><a href="#zotero%7C13014974%2FYBF3A9PZ">(Ballsun-Stanton et al., 2026)</a></cite>).
 <!-- #endregion -->
 
 <!-- #region editable=true slideshow={"slide_type": ""} -->
